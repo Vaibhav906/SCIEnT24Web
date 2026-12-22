@@ -6,6 +6,7 @@ import FaqSection from '../components/FaqSection';
 import Footer from '../components/Footer';
 import Navbar from '../components/Navbar';
 import ScrollytellingStage from '../components/ScrollytellingStage';
+import FlexCarouselSection from '../components/FlexCarouselSection';
 
 export default function NewLanding() {
   const stageRef = useRef(null);
@@ -40,6 +41,7 @@ export default function NewLanding() {
 
       <main>
         <ScrollytellingStage stageRef={stageRef} />
+        <FlexCarouselSection />
         <FaqSection />
         <ContactSection />
       </main>
